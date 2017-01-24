@@ -11,4 +11,4 @@
 
 ### お知らせ ###
 2016/11/18
-今回作業の場をGitからBitbucketに移行しました。
+今回作業の場をGitから[Bitbucket](https://bitbucket.org/Sharoku-haga/flyinggirl)に移行しました。
